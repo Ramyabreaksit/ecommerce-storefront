@@ -11,11 +11,5 @@ React (Vite), React Router, Context API, plain CSS
     npm install
     npm run dev
 
-## Live link
-Add your Vercel URL here.
 
-## Screenshots
-Add desktop and mobile screenshots here.
 
-## AI usage
-The initial code (components, cart logic, styling and this README) was generated with Claude AI. (Add what you changed yourself.)
